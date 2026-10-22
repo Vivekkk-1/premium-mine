@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 336 336" fill="none">
+  <style>
+    .bar { transform-box: fill-box; transform-origin: center bottom; transform: scaleY(.04); animation: grow-bar .65s cubic-bezier(.22,.7,.25,1) forwards; }
+    .bar-2 { animation-delay: .12s; }
+    .bar-3 { animation-delay: .24s; }
+    .trend { stroke-dasharray: 1; stroke-dashoffset: 1; animation: draw-line .8s cubic-bezier(.22,.7,.25,1) .62s forwards; }
+    .trend-dot { opacity: 0; transform-box: fill-box; transform-origin: center; animation: pop-dot .42s ease-out 1.36s forwards; }
+    @keyframes grow-bar { to { transform: scaleY(1); } }
+    @keyframes draw-line { to { stroke-dashoffset: 0; } }
+    @keyframes pop-dot { from { opacity: 0; transform: scale(.4); } to { opacity: 1; transform: scale(1); } }
+    @keyframes dot-pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.16); } }
+    @media (prefers-reduced-motion: reduce) {
+      .bar { transform: none; animation: none; }
+      .trend { stroke-dasharray: none; stroke-dashoffset: 0; animation: none; }
+      .trend-dot { opacity: 1; transform: none; animation: none; }
+    }
+  </style>
+  <rect width="336" height="336" rx="62" fill="#1b2a25"/>
+  <rect class="bar bar-1" x="61" y="185" width="51" height="84" rx="13" fill="#466f4b"/>
+  <rect class="bar bar-2" x="143" y="146" width="50" height="123" rx="12" fill="#7f9b78"/>
+  <rect class="bar bar-3" x="224" y="101" width="50" height="168" rx="12" fill="#b7d3a6"/>
+  <path class="trend" pathLength="1" d="M67 159 134 109 184 130 263 56" stroke="#d7edc6" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="trend-dot" cx="263" cy="56" r="17" fill="#d7edc6"/>
+</svg>

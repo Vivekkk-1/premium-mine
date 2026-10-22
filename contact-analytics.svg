@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 350" fill="none">
+  <defs>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#13291e" flood-opacity=".28"/>
+    </filter>
+    <linearGradient id="card" x1="140" y1="40" x2="400" y2="270" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8FAF5"/>
+      <stop offset="1" stop-color="#E8EFE4"/>
+    </linearGradient>
+    <linearGradient id="line" x1="194" y1="210" x2="364" y2="104" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#79A477"/>
+      <stop offset="1" stop-color="#2DBDAA"/>
+    </linearGradient>
+  </defs>
+
+  <circle cx="268" cy="168" r="145" fill="#A9C9A2" fill-opacity=".08"/>
+  <circle cx="268" cy="168" r="116" stroke="#D7EDC6" stroke-opacity=".18"/>
+  <g class="main-card" filter="url(#shadow)">
+    <rect x="128" y="35" width="292" height="230" rx="16" fill="url(#card)"/>
+    <circle cx="151" cy="58" r="4" fill="#A9BBA7"/>
+    <circle cx="165" cy="58" r="4" fill="#A9BBA7" fill-opacity=".6"/>
+    <circle cx="179" cy="58" r="4" fill="#A9BBA7" fill-opacity=".35"/>
+    <path d="M145 76H403" stroke="#DCE5D9"/>
+    <text x="148" y="98" fill="#617264" font-family="Arial,sans-serif" font-size="9" font-weight="700" letter-spacing="1.5">BUSINESS INSIGHTS</text>
+    <text x="148" y="124" fill="#263E31" font-family="Arial,sans-serif" font-size="20" font-weight="700">From question to clarity.</text>
+    <rect x="148" y="143" width="252" height="94" rx="8" fill="#F1F5EF"/>
+    <path d="M160 216H389M160 192H389M160 168H389" stroke="#DCE5D9" stroke-dasharray="3 5"/>
+    <path d="M164 211C181 201 187 207 204 191C221 176 233 187 249 174C265 161 278 178 294 158C310 139 323 165 338 148C353 131 367 139 385 120" stroke="url(#line)" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="385" cy="120" r="6" fill="#2DBDAA" stroke="#F1F5EF" stroke-width="3"/>
+    <rect x="148" y="248" width="73" height="5" rx="2.5" fill="#D7E1D4"/>
+    <rect x="228" y="248" width="47" height="5" rx="2.5" fill="#D7E1D4"/>
+    <rect x="282" y="248" width="64" height="5" rx="2.5" fill="#D7E1D4"/>
+  </g>
+  <g class="metric-card" filter="url(#shadow)">
+    <rect x="22" y="175" width="148" height="112" rx="13" fill="#F8FAF5"/>
+    <text x="40" y="199" fill="#718174" font-family="Arial,sans-serif" font-size="8" font-weight="700" letter-spacing="1.1">KEY TAKEAWAY</text>
+    <text x="40" y="233" fill="#263E31" font-family="Arial,sans-serif" font-size="16" font-weight="700">Clear answer</text>
+    <path d="M42 258L57 250L69 254L82 237L96 242L111 225L127 230L148 211" stroke="#4D7950" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="148" cy="211" r="4" fill="#2DBDAA"/>
+  </g>
+  <g class="insight-chip">
+    <rect x="290" y="277" width="142" height="38" rx="19" fill="#D7EDC6"/>
+    <circle cx="310" cy="296" r="5" fill="#4D7950"/>
+    <text x="361" y="300" text-anchor="middle" fill="#304B35" font-family="Arial,sans-serif" font-size="8" font-weight="700" letter-spacing=".45">QUESTION → INSIGHT</text>
+  </g>
+</svg>
