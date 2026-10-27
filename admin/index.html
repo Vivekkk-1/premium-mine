@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#f4f6f2"><title>Blog editor | Vivek Dubey</title>
+  <link rel="icon" type="image/svg+xml" href="/logo.svg"><link rel="stylesheet" href="/admin/admin.css">
+  <script src="/admin/admin.js" defer></script>
+</head>
+<body>
+  <main class="admin-shell">
+    <header class="admin-header"><a href="/" class="admin-brand">Vivek Dubey <span>/ Blog Studio</span></a><a href="/blog/" target="_blank" rel="noopener">View public blog ↗</a></header>
+    <section id="login-panel" class="panel login-panel"><p class="eyebrow">PRIVATE WORKSPACE</p><h1>Sign in to Blog Studio</h1><p>Use the admin password stored in your Cloudflare Pages secret.</p><form id="login-form"><label>Admin password<input id="admin-password" type="password" autocomplete="current-password" required></label><button class="primary">Sign in <span>↗</span></button><p id="login-message" class="message" role="status"></p></form></section>
+    <section id="studio" hidden>
+      <div class="studio-heading"><div><p class="eyebrow">WRITE / EDIT / PUBLISH</p><h1>Your articles</h1><p>Draft thoughtfully. Publish original, useful answers for your readers.</p></div><button id="logout" class="quiet">Sign out</button></div>
+      <div class="studio-grid"><aside class="panel post-list-panel"><button id="new-post" class="primary full">New article <span>＋</span></button><div id="post-list" class="post-list"></div></aside>
+        <form id="post-form" class="panel editor">
+          <input id="post-id" type="hidden"><label>Title<input id="post-title" maxlength="160" required placeholder="A clear, useful article title"></label>
+          <div class="two-col"><label>URL slug<input id="post-slug" maxlength="90" required placeholder="generated-from-title"></label><label>Tags<input id="post-tags" placeholder="SQL, Power BI, Analytics"></label></div>
+          <label>Short summary<textarea id="post-excerpt" maxlength="320" rows="2" placeholder="What will readers learn? Keep it concise."></textarea></label>
+          <label>Article <span class="hint">Markdown supported: ## headings, **bold**, lists, links</span><textarea id="post-content" rows="18" required placeholder="# Start with the question&#10;&#10;Share your method, findings, and practical takeaway..." spellcheck="true"></textarea></label>
+          <div class="form-bottom"><p id="save-message" class="message" role="status"></p><div><button id="delete-post" class="danger" type="button" hidden>Delete</button><button class="secondary" type="submit" name="status" value="draft">Save draft</button><button class="primary" type="submit" name="status" value="published">Publish <span>↗</span></button></div></div>
+        </form>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,8 @@
+import { SITE_URL, esc, dateLabel, markdown, layout, html } from '../_lib/render.js';
+export async function onRequestGet({env}) {
+  const {results=[]} = await env.BLOG_DB.prepare("SELECT slug,title,excerpt,tags,published_at FROM posts WHERE status='published' ORDER BY published_at DESC").all();
+  const cards = results.length ? results.map(p => { let tags=[]; try { tags=JSON.parse(p.tags||'[]'); } catch {} return `<article class="blog-card"><p class="blog-meta">${dateLabel(p.published_at)}${tags.length ? ` <span>·</span> ${tags.map(esc).join(' · ')}` : ''}</p><h2><a href="/blog/${encodeURIComponent(p.slug)}">${esc(p.title)} <span aria-hidden="true">↗</span></a></h2><p>${esc(p.excerpt || 'Notes and practical takeaways from data analysis work.')}</p><a class="blog-read" href="/blog/${encodeURIComponent(p.slug)}">Read article <span aria-hidden="true">↗</span></a></article>`; }).join('') : '<p class="blog-empty">New articles are on the way. Please check back soon.</p>'; 
+  const body = `<section class="blog-hero"><p class="blog-kicker">FIELD NOTES / DATA & BUSINESS</p><h1>Ideas shaped by <em>data.</em></h1><p>Practical notes on analytics, dashboards, and turning business questions into clear decisions.</p></section><section class="blog-list" aria-label="Articles">${cards}</section>`;
+  const schema = JSON.stringify({'@context':'https://schema.org','@type':'Blog','name':'Vivek Dubey — Data Analytics Notes','url':`${SITE_URL}/blog/`}).replace(/</g,'\\u003c');
+  return html(layout('Data Analytics Blog | Vivek Dubey', 'Practical data analytics articles by Vivek Dubey, a Data Analyst in Mumbai. Explore SQL, Excel, Power BI, dashboards, and business insights.', body, `${SITE_URL}/blog/`, schema));
+}
