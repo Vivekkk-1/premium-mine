@@ -13,12 +13,12 @@ The portfolio remains a static site. Cloudflare Pages Functions provide the smal
 
 ## Using it
 
-- Admin/editor: `https://www.vivekdube.in/admin/`
-- Public blog: `https://www.vivekdube.in/blog/`
-- Sitemap: `https://www.vivekdube.in/sitemap.xml`
+- Admin/editor: `https://vivekdube.in/admin/`
+- Public blog: `https://vivekdube.in/blog/`
+- Sitemap: `https://vivekdube.in/sitemap.xml`
 - `robots.txt` includes the sitemap and disallows crawling the admin/API paths.
 
-The editor supports drafts, publish/update, delete, title, custom URL slug, summary, tags, and Markdown content. Public articles are server-rendered with canonical URLs, descriptions, Open Graph tags, and BlogPosting structured data. After the first deployment, submit `https://www.vivekdube.in/sitemap.xml` in Google Search Console. Search engines decide when and where pages rank; publishing alone cannot guarantee rankings. Prioritize original articles with first-hand analysis, clear answers, useful visuals/data, and links to relevant portfolio projects.
+The editor supports drafts, publish/update, delete, title, custom URL slug, summary, tags, and Markdown content. Public articles are server-rendered with canonical URLs, descriptions, Open Graph tags, and BlogPosting structured data. After the first deployment, submit `https://vivekdube.in/sitemap.xml` in Google Search Console. Search engines decide when and where pages rank; publishing alone cannot guarantee rankings. Prioritize original articles with first-hand analysis, clear answers, useful visuals/data, and links to relevant portfolio projects.
 
 ## Free tier notes
 
