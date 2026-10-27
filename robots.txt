@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /admin/
 Disallow: /api/admin/
-Sitemap: https://www.vivekdube.in/sitemap.xml
+Sitemap: https://vivekdube.in/sitemap.xml
