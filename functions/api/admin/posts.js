@@ -1,5 +1,5 @@
-import { json } from '../../../_lib/render.js';
-import { requireAdmin, sameOrigin, safeSlug } from '../../../_lib/auth.js';
+import { json } from '../../_lib/render.js';
+import { requireAdmin, sameOrigin, safeSlug } from '../../_lib/auth.js';
 const fields = `id, slug, title, excerpt, content, tags, status, created_at, updated_at, published_at`;
 function normalize(input) {
   const title = String(input.title || '').trim().slice(0,160);
