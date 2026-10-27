@@ -1,4 +1,4 @@
-export const SITE_URL = 'https://www.vivekdube.in';
+export const SITE_URL = 'https://vivekdube.in';
 export const esc = (value = '') => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 export const dateLabel = value => value ? new Intl.DateTimeFormat('en-IN', { dateStyle: 'long', timeZone: 'Asia/Kolkata' }).format(new Date(value)) : '';
 export function markdown(source = '') {
